@@ -8,7 +8,7 @@
       "nieuw": 0.46,
       "vendor_url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
       "archive_url": "",
-      "alt": 14.64,
+      "alt": 14.56,
       "flags": [
         "out_of_band",
         "extractor_disagreement"
@@ -18,7 +18,7 @@
     {
       "provider_slug": "icedrive",
       "oud": 5.55,
-      "nieuw": 74.18,
+      "nieuw": 73.76,
       "vendor_url": "https://icedrive.net/plans",
       "archive_url": "",
       "alt": null,
@@ -29,21 +29,9 @@
       "beoordeling": "geen beoordeling aanwezig"
     },
     {
-      "provider_slug": "sync-com",
-      "oud": 3.5,
-      "nieuw": 9,
-      "vendor_url": "https://www.sync.com/pricing-individual/",
-      "archive_url": "",
-      "alt": null,
-      "flags": [
-        "suspect_jump"
-      ],
-      "beoordeling": "beoordeling verlopen op 2026-10-31"
-    },
-    {
       "provider_slug": "filen",
       "oud": 2.25,
-      "nieuw": 2.2,
+      "nieuw": 2.19,
       "vendor_url": "https://filen.io/pricing",
       "archive_url": "",
       "alt": null,
@@ -67,7 +55,7 @@
     {
       "provider_slug": "mega",
       "oud": null,
-      "nieuw": 3.87,
+      "nieuw": 3.85,
       "vendor_url": "https://mega.io/pricing",
       "archive_url": "",
       "alt": null,
