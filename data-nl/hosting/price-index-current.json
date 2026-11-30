@@ -7,12 +7,12 @@
   "currency": "EUR",
   "catalogueFx": {
     "base": "EUR",
-    "usdPerEur": 1.1052,
-    "rateDate": "2026-11-13"
+    "usdPerEur": 1.099,
+    "rateDate": "2026-11-20"
   },
   "unit": "/mnd",
   "updated": "2026-11-02",
-  "generated": "2026-11-20",
+  "generated": "2026-11-27",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-11-02",
@@ -42,8 +42,8 @@
     "underReview": 3
   },
   "providersTracked": 12,
-  "averagePrice": 8.33,
-  "medianPrice": 4.31,
+  "averagePrice": 8.35,
+  "medianPrice": 4.32,
   "cheapest": {
     "provider": "Vimexx",
     "price": 0.45,
@@ -119,15 +119,6 @@
       "url": "https://kieshosting.nl/tools/antagonist"
     },
     {
-      "provider": "Cloudways",
-      "slug": "cloudways",
-      "price": 11,
-      "currency": "USD",
-      "rating": 4.2,
-      "bestFor": "Meerdere sites hosten",
-      "url": "https://kieshosting.nl/tools/cloudways"
-    },
-    {
       "provider": "TransIP",
       "slug": "transip",
       "price": 9.99,
@@ -135,6 +126,15 @@
       "rating": 4.3,
       "bestFor": "Zakelijk en gevorderd",
       "url": "https://kieshosting.nl/tools/transip"
+    },
+    {
+      "provider": "Cloudways",
+      "slug": "cloudways",
+      "price": 11,
+      "currency": "USD",
+      "rating": 4.2,
+      "bestFor": "Meerdere sites hosten",
+      "url": "https://kieshosting.nl/tools/cloudways"
     },
     {
       "provider": "Hetzner",

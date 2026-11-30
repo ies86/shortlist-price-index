@@ -7,7 +7,7 @@
   "currency": "EUR",
   "unit": "/mnd",
   "updated": "2026-11-02",
-  "generated": "2026-11-18",
+  "generated": "2026-11-26",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-11-02",
@@ -37,7 +37,7 @@
     "underReview": 3
   },
   "providersTracked": 13,
-  "averagePrice": 2.71,
+  "averagePrice": 2.69,
   "medianPrice": 2.33,
   "cheapest": {
     "provider": "PrivadoVPN",
@@ -62,7 +62,7 @@
     {
       "provider": "Private Internet Access",
       "slug": "private-internet-access",
-      "price": 1.79,
+      "price": 1.69,
       "currency": "EUR",
       "rating": 4.2,
       "bestFor": "Onbeperkt aantal apparaten",
@@ -87,6 +87,15 @@
       "url": "https://kiesvpn.nl/tools/ipvanish"
     },
     {
+      "provider": "CyberGhost",
+      "slug": "cyberghost",
+      "price": 1.99,
+      "currency": "EUR",
+      "rating": 4.3,
+      "bestFor": "7 apparaten tegelijk",
+      "url": "https://kiesvpn.nl/tools/cyberghost"
+    },
+    {
       "provider": "PrivateVPN",
       "slug": "privatevpn",
       "price": 2.08,
@@ -94,15 +103,6 @@
       "rating": 4,
       "bestFor": "Voordelig streamen",
       "url": "https://kiesvpn.nl/tools/privatevpn"
-    },
-    {
-      "provider": "CyberGhost",
-      "slug": "cyberghost",
-      "price": 2.19,
-      "currency": "EUR",
-      "rating": 4.3,
-      "bestFor": "7 apparaten tegelijk",
-      "url": "https://kiesvpn.nl/tools/cyberghost"
     },
     {
       "provider": "hide.me",

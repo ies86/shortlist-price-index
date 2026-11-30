@@ -4,7 +4,7 @@
   "license": "CC BY 4.0 - free to reuse with attribution and a link to eSIMShortlist",
   "methodology": "USD per GB = price of each provider's 5 GB / 30-day reference plan divided by 5. Unlimited plans and free tiers excluded. Hand-curated guide prices; automated monthly measurement in rollout.",
   "updated": "2026-11-02",
-  "generated": "2026-11-21",
+  "generated": "2026-11-27",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-11-02",
@@ -21,9 +21,9 @@
     "underReview": 0
   },
   "basisGb": 5,
-  "providersTracked": 6,
-  "averagePricePerGB": 3.64,
-  "medianPricePerGB": 3.75,
+  "providersTracked": 5,
+  "averagePricePerGB": 3.59,
+  "medianPricePerGB": 3.59,
   "cheapest": {
     "provider": "GigSky",
     "pricePerGB": 3.06
@@ -50,12 +50,6 @@
       "slug": "roamless",
       "referencePlanUSD": 17.95,
       "pricePerGB": 3.59
-    },
-    {
-      "provider": "Airalo",
-      "slug": "airalo",
-      "referencePlanUSD": 19.5,
-      "pricePerGB": 3.9
     },
     {
       "provider": "Saily",

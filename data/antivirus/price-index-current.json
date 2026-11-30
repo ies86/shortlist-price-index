@@ -6,7 +6,7 @@
   "methodology": "Lowest paid monthly price per provider. Free tiers excluded. Hand-curated guide prices; automated monthly measurement in rollout.",
   "unit": "/mo",
   "updated": "2026-11-02",
-  "generated": "2026-11-19",
+  "generated": "2026-11-25",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-11-02",
@@ -176,7 +176,7 @@
         "renewal": 77.99,
         "multiplier": 1.6,
         "threeYearTotal": 205.06,
-        "checkedAt": "2026-11-09"
+        "checkedAt": "2026-11-23"
       },
       {
         "provider": "F-Secure Total",
@@ -185,7 +185,7 @@
         "renewal": 84.99,
         "multiplier": 1,
         "threeYearTotal": 254.97,
-        "checkedAt": "2026-11-09"
+        "checkedAt": "2026-11-23"
       },
       {
         "provider": "Bitdefender Total Security",
@@ -203,7 +203,7 @@
         "renewal": 124.99,
         "multiplier": 2.5,
         "threeYearTotal": 299.97,
-        "checkedAt": "2026-11-09"
+        "checkedAt": "2026-11-23"
       },
       {
         "provider": "LifeLock",
@@ -212,7 +212,7 @@
         "renewal": 124.99,
         "multiplier": 1,
         "threeYearTotal": 374.97,
-        "checkedAt": "2026-11-09"
+        "checkedAt": "2026-11-23"
       }
     ]
   },
