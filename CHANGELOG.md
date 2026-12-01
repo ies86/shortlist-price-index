@@ -2,6 +2,24 @@
 
 All notable changes to the Shortlist Price Index dataset. Snapshots are taken monthly; each entry lists the snapshot date and what changed.
 
+## 2026-12-01: aloSIM leaves the measured travel eSIM set (method `esim-v4-2026-12`)
+
+- **Why.** Since 25 November 2026 aloSIM sells its Europe plans by trip length. For 30 days it now
+  offers 3 GB, 10 GB, 20 GB, 50 GB and an unlimited plan, and no 5 GB plan. The reference unit of
+  this category is 5 GB for 30 days in Europe, so there is no price left to measure. We saw the new
+  line-up in four readings: on 25, 26 and 30 November from a United States connection and on
+  1 December from the Netherlands.
+- **What changes.** From the December 2026 run the category is measured over five providers:
+  BNESIM, Jetpac, Nomad, Roamless and Saily. Observations from this run carry `scraper_version`
+  `prijsmeter-1.0.0/esim-v4-2026-12`. The reference unit itself is unchanged: 5 GB, 30 days, Europe,
+  and price per GB is the plan price divided by 5.
+- **What it means for the series.** November 2026 was measured over six providers and December 2026
+  is measured over five. A comparison across that boundary compares two different sets, so read a
+  month-on-month change there with that in mind.
+- **Coming back.** aloSIM returns to the measured set as soon as its own page shows a 5 GB plan for
+  30 days in Europe again. It stays in the comparison on esimshortlist.com, without a reference
+  price.
+
 ## 2026-11-18: seven misread observations withdrawn; corrected averages for password managers, website builders and SEO tools
 
 - **What was wrong.** Seven observations had read the wrong number from the vendor's page and were
