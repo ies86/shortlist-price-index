@@ -6,7 +6,7 @@
   "methodology": "Lowest paid monthly price per provider. Free tiers excluded. Hand-curated guide prices; automated monthly measurement in rollout.",
   "unit": "/mo",
   "updated": "2026-11-02",
-  "generated": "2026-11-27",
+  "generated": "2026-12-05",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-11-02",
@@ -43,7 +43,7 @@
       "url": "https://websiteshortlist.com/tools/carrd"
     },
     {
-      "provider": "Hostinger Website Builder",
+      "provider": "Hostinger AI Builder",
       "slug": "hostinger-builder",
       "price": 1.99,
       "rating": 4.2,

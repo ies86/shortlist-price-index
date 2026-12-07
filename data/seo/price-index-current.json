@@ -5,22 +5,22 @@
   "license": "CC BY 4.0 - free to reuse with attribution and a link to SEOShortlist",
   "methodology": "Lowest paid monthly price per provider. Free tiers excluded. Hand-curated guide prices; automated monthly measurement in rollout.",
   "unit": "/mo",
-  "updated": "2026-11-02",
-  "generated": "2026-11-25",
+  "updated": "2026-12-07",
+  "generated": "2026-12-07",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
-    "date": "2026-11-02",
-    "month": "2026-11",
+    "date": "2026-12-07",
+    "month": "2026-12",
     "basis": "measured",
     "currency": "USD",
-    "providersMeasured": 14,
-    "averagePrice": 62.03,
-    "medianPrice": 46.06,
+    "providersMeasured": 12,
+    "averagePrice": 63.15,
+    "medianPrice": 45.36,
     "cheapestPrice": 7,
     "fx": null,
     "alsoIn": null,
-    "notMeasured": 0,
-    "underReview": 1
+    "notMeasured": 1,
+    "underReview": 2
   },
   "providersTracked": 15,
   "averagePrice": 54.84,
@@ -225,6 +225,18 @@
       "count": 14,
       "n_missing": 0,
       "n_under_review": 1,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-12-07",
+      "month": "2026-12",
+      "measured": true,
+      "avg": 63.15,
+      "median": 45.36,
+      "cheapest": 7,
+      "count": 12,
+      "n_missing": 1,
+      "n_under_review": 2,
       "currency": "USD"
     }
   ]

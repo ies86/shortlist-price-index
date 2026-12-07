@@ -1,0 +1,30 @@
+{
+  "niche": "website-builders",
+  "maand": "2026-12",
+  "n_total": 18,
+  "n_observed_new": 0,
+  "n_observed_changed": 0,
+  "n_observed_unchanged": 12,
+  "n_under_review": 4,
+  "n_missing": 2,
+  "canary_ok": true,
+  "alarms": [
+    {
+      "type": "dekking_gedaald",
+      "ernst": "verwerp_aggregaat",
+      "detail": {
+        "schoon": 12,
+        "rollingMedian": 14.5
+      }
+    },
+    {
+      "type": "vlakke_lijn",
+      "ernst": "onderzoek",
+      "detail": {
+        "onveranderd": 12,
+        "veranderbaar": 12
+      }
+    }
+  ],
+  "publishable": false
+}

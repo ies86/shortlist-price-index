@@ -1,0 +1,55 @@
+{
+  "maand": "2026-12",
+  "niche": "website-builders",
+  "items": [
+    {
+      "provider_slug": "hostinger-builder",
+      "oud": 2.99,
+      "nieuw": 1.99,
+      "vendor_url": "https://www.hostinger.com/website-builder",
+      "archive_url": "",
+      "alt": 2.79,
+      "flags": [
+        "extractor_disagreement"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    },
+    {
+      "provider_slug": "jimdo",
+      "oud": 13.41,
+      "nieuw": 13.18,
+      "vendor_url": "https://www.jimdo.com/pricing/website/",
+      "archive_url": "",
+      "alt": 10.98,
+      "flags": [
+        "extractor_disagreement"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    },
+    {
+      "provider_slug": "10web",
+      "oud": 10,
+      "nieuw": 168,
+      "vendor_url": "https://10web.io/pricing/",
+      "archive_url": "",
+      "alt": null,
+      "flags": [
+        "out_of_band",
+        "suspect_jump"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    },
+    {
+      "provider_slug": "squarespace",
+      "oud": 19,
+      "nieuw": 12.96,
+      "vendor_url": "https://www.squarespace.com/pricing",
+      "archive_url": "",
+      "alt": 0.09,
+      "flags": [
+        "extractor_disagreement"
+      ],
+      "beoordeling": "beoordeling verlopen op 2026-11-30"
+    }
+  ]
+}

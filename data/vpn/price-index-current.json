@@ -5,22 +5,22 @@
   "license": "CC BY 4.0 - free to reuse with attribution and a link to VPNShortlist",
   "methodology": "Lowest paid monthly price per provider. Free tiers excluded. Prices are read from each provider's own pricing page by a weekly price watch. A monthly measurement is archived in history.",
   "unit": "/mo",
-  "updated": "2026-11-02",
-  "generated": "2026-11-27",
+  "updated": "2026-12-07",
+  "generated": "2026-12-07",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
-    "date": "2026-11-02",
-    "month": "2026-11",
+    "date": "2026-12-07",
+    "month": "2026-12",
     "basis": "measured",
     "currency": "USD",
-    "providersMeasured": 10,
-    "averagePrice": 4.96,
-    "medianPrice": 3.98,
-    "cheapestPrice": 2.19,
+    "providersMeasured": 12,
+    "averagePrice": 4.48,
+    "medianPrice": 3.41,
+    "cheapestPrice": 1.93,
     "fx": {
       "base": "EUR",
-      "usdPerEur": 1.1172,
-      "rateDate": "2026-10-30",
+      "usdPerEur": 1.0801,
+      "rateDate": "2026-12-04",
       "exactOnMeasurementDate": false,
       "source": "European Central Bank via frankfurter.app"
     },
@@ -28,16 +28,16 @@
       "currency": "EUR",
       "derived": true,
       "note": "Omgerekend uit de gemeten bedragen met de ECB-referentiekoers van rateDate hierboven. Niet zelf gemeten.",
-      "averagePrice": 4.44,
-      "medianPrice": 3.56,
-      "cheapestPrice": 1.96
+      "averagePrice": 4.15,
+      "medianPrice": 3.16,
+      "cheapestPrice": 1.79
     },
-    "notMeasured": 2,
-    "underReview": 3
+    "notMeasured": 1,
+    "underReview": 2
   },
   "providersTracked": 13,
-  "averagePrice": 3.04,
-  "medianPrice": 2.33,
+  "averagePrice": 3.03,
+  "medianPrice": 2.39,
   "cheapest": {
     "provider": "PrivadoVPN",
     "price": 1.11
@@ -72,6 +72,14 @@
       "url": "https://vpnshortlist.com/tools/private-internet-access"
     },
     {
+      "provider": "Surfshark",
+      "slug": "surfshark",
+      "price": 2.09,
+      "rating": 4.6,
+      "bestFor": "Unlimited devices",
+      "url": "https://vpnshortlist.com/tools/surfshark"
+    },
+    {
       "provider": "PureVPN",
       "slug": "purevpn",
       "price": 2.15,
@@ -90,7 +98,7 @@
     {
       "provider": "IPVanish",
       "slug": "ipvanish",
-      "price": 2.19,
+      "price": 2.39,
       "rating": 4,
       "bestFor": "Unlimited devices",
       "url": "https://vpnshortlist.com/tools/ipvanish"
@@ -98,18 +106,10 @@
     {
       "provider": "hide.me",
       "slug": "hide-me",
-      "price": 2.33,
+      "price": 2.41,
       "rating": 4.1,
       "bestFor": "10 devices at once",
       "url": "https://vpnshortlist.com/tools/hide-me"
-    },
-    {
-      "provider": "Surfshark",
-      "slug": "surfshark",
-      "price": 2.49,
-      "rating": 4.6,
-      "bestFor": "Unlimited devices",
-      "url": "https://vpnshortlist.com/tools/surfshark"
     },
     {
       "provider": "ExpressVPN",
@@ -262,6 +262,25 @@
         "basis": "EUR",
         "usd_per_eur": 1.1172,
         "koersdatum": "2026-10-30",
+        "exact": false,
+        "bron": "European Central Bank via frankfurter.app"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "month": "2026-12",
+      "measured": true,
+      "avg": 4.48,
+      "median": 3.41,
+      "cheapest": 1.93,
+      "count": 12,
+      "n_missing": 1,
+      "n_under_review": 2,
+      "currency": "USD",
+      "fx": {
+        "basis": "EUR",
+        "usd_per_eur": 1.0801,
+        "koersdatum": "2026-12-04",
         "exact": false,
         "bron": "European Central Bank via frankfurter.app"
       }

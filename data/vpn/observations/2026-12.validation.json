@@ -1,0 +1,13 @@
+{
+  "niche": "vpn",
+  "maand": "2026-12",
+  "n_total": 15,
+  "n_observed_new": 0,
+  "n_observed_changed": 4,
+  "n_observed_unchanged": 8,
+  "n_under_review": 2,
+  "n_missing": 1,
+  "canary_ok": true,
+  "alarms": [],
+  "publishable": true
+}

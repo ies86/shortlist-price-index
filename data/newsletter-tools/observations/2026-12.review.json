@@ -1,0 +1,55 @@
+{
+  "maand": "2026-12",
+  "niche": "newsletter-tools",
+  "items": [
+    {
+      "provider_slug": "brevo",
+      "oud": 8.08,
+      "nieuw": 8.08,
+      "vendor_url": "https://www.brevo.com/pricing/",
+      "archive_url": "",
+      "alt": 97,
+      "flags": [
+        "extractor_disagreement"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    },
+    {
+      "provider_slug": "aweber",
+      "oud": null,
+      "nieuw": 15,
+      "vendor_url": "https://www.aweber.com/pricing.htm",
+      "archive_url": "",
+      "alt": 12.49,
+      "flags": [
+        "extractor_disagreement"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    },
+    {
+      "provider_slug": "klaviyo",
+      "oud": 5,
+      "nieuw": 20,
+      "vendor_url": "https://www.klaviyo.com/pricing",
+      "archive_url": "",
+      "alt": null,
+      "flags": [
+        "out_of_band",
+        "suspect_jump"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    },
+    {
+      "provider_slug": "beehiiv",
+      "oud": 43.08,
+      "nieuw": 95,
+      "vendor_url": "https://www.beehiiv.com/pricing",
+      "archive_url": "",
+      "alt": null,
+      "flags": [
+        "suspect_jump"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    }
+  ]
+}

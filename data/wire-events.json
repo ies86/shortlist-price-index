@@ -697,5 +697,341 @@
     },
     "archief_getoetst": false,
     "citeer": "coursera raised the price of its coursera-plus-annual plan from €343 to €355 per year (+3.5%) between 2026-10 and 2026-11 (Shortlist Price Index, measured on the vendor's own pricing page; coursera prices in EUR, so the change is stated in EUR and carries no exchange-rate movement; billed annually)."
+  },
+  {
+    "id": "backup|sync-com|sync-solo|2026-12",
+    "datum": "2026-12",
+    "categorie": "Cloud backup",
+    "provider": "sync-com",
+    "plan_id": "sync-solo",
+    "oud": 4,
+    "nieuw": 2.67,
+    "deltaPct": -33.3,
+    "valuta": "USD",
+    "oud_usd": 4,
+    "nieuw_usd": 2.67,
+    "usd_delta_pct": -33.3,
+    "fx_naar_usd": {
+      "2026-11": 1,
+      "2026-12": 1
+    },
+    "lijstprijs": {
+      "oud": 4,
+      "nieuw": 2.67,
+      "per": "month"
+    },
+    "richting": "verlaging",
+    "basis": "meting-op-meting",
+    "gemeten_maanden": [
+      "2026-11",
+      "2026-12"
+    ],
+    "run_ids": [
+      "2026-11_r1",
+      "2026-12_r1"
+    ],
+    "bron_url": "https://www.sync.com/pricing-individual/",
+    "archief_url": "https://web.archive.org/web/20261207073008/https://www.sync.com/pricing-individual/",
+    "onafhankelijk_na_te_lopen": true,
+    "archief_urls": {
+      "2026-11": "https://web.archive.org/web/20261123075728/https://www.sync.com/pricing-individual/",
+      "2026-12": "https://web.archive.org/web/20261207073008/https://www.sync.com/pricing-individual/"
+    },
+    "archief_getoetst": false,
+    "citeer": "sync-com lowered the price of its sync-solo plan from $4 to $2.67 per month (-33.3%) between 2026-11 and 2026-12 (Shortlist Price Index, measured on the vendor's own pricing page)."
+  },
+  {
+    "id": "backup|tresorit|tresorit-personal|2026-12",
+    "datum": "2026-12",
+    "categorie": "Cloud backup",
+    "provider": "tresorit",
+    "plan_id": "tresorit-personal",
+    "oud": 3.99,
+    "nieuw": 4.79,
+    "deltaPct": 20.1,
+    "valuta": "EUR",
+    "oud_usd": 4.46,
+    "nieuw_usd": 5.17,
+    "usd_delta_pct": 15.9,
+    "fx_naar_usd": {
+      "2026-11": 1.1172,
+      "2026-12": 1.0801
+    },
+    "lijstprijs": {
+      "oud": 3.99,
+      "nieuw": 4.79,
+      "per": "month"
+    },
+    "richting": "verhoging",
+    "basis": "meting-op-meting",
+    "gemeten_maanden": [
+      "2026-11",
+      "2026-12"
+    ],
+    "run_ids": [
+      "2026-11_r1",
+      "2026-12_r1"
+    ],
+    "bron_url": "https://tresorit.com/pricing/personal",
+    "archief_url": "https://web.archive.org/web/20261207073433/https://tresorit.com/pricing/personal",
+    "onafhankelijk_na_te_lopen": true,
+    "archief_urls": {
+      "2026-11": "https://web.archive.org/web/20261102073747/https://tresorit.com/pricing/personal",
+      "2026-12": "https://web.archive.org/web/20261207073433/https://tresorit.com/pricing/personal"
+    },
+    "archief_getoetst": false,
+    "citeer": "tresorit raised the price of its tresorit-personal plan from €3.99 to €4.79 per month (+20.1%) between 2026-11 and 2026-12 (Shortlist Price Index, measured on the vendor's own pricing page; tresorit prices in EUR, so the change is stated in EUR and carries no exchange-rate movement)."
+  },
+  {
+    "id": "vpn|surfshark|surfshark-starter|2026-12",
+    "datum": "2026-12",
+    "categorie": "VPN services",
+    "provider": "surfshark",
+    "plan_id": "surfshark-starter",
+    "oud": 2.49,
+    "nieuw": 2.39,
+    "deltaPct": -4,
+    "valuta": "EUR",
+    "oud_usd": 2.78,
+    "nieuw_usd": 2.58,
+    "usd_delta_pct": -7.2,
+    "fx_naar_usd": {
+      "2026-11": 1.1172,
+      "2026-12": 1.0801
+    },
+    "lijstprijs": {
+      "oud": 2.49,
+      "nieuw": 2.39,
+      "per": "month"
+    },
+    "richting": "verlaging",
+    "basis": "meting-op-meting",
+    "gemeten_maanden": [
+      "2026-11",
+      "2026-12"
+    ],
+    "run_ids": [
+      "2026-11_r1",
+      "2026-12_r1"
+    ],
+    "bron_url": "https://surfshark.com/pricing",
+    "archief_url": "https://web.archive.org/web/20261206204807/https://surfshark.com/pricing",
+    "onafhankelijk_na_te_lopen": true,
+    "archief_urls": {
+      "2026-11": "https://web.archive.org/web/20261102071732/https://surfshark.com/pricing",
+      "2026-12": "https://web.archive.org/web/20261206204807/https://surfshark.com/pricing"
+    },
+    "archief_getoetst": false,
+    "citeer": "surfshark lowered the price of its surfshark-starter plan from €2.49 to €2.39 per month (-4.0%) between 2026-11 and 2026-12 (Shortlist Price Index, measured on the vendor's own pricing page; surfshark prices in EUR, so the change is stated in EUR and carries no exchange-rate movement)."
+  },
+  {
+    "id": "vpn|ipvanish|ipvanish-2yr|2026-12",
+    "datum": "2026-12",
+    "categorie": "VPN services",
+    "provider": "ipvanish",
+    "plan_id": "ipvanish-2yr",
+    "oud": 2.19,
+    "nieuw": 2.39,
+    "deltaPct": 9.1,
+    "valuta": "USD",
+    "oud_usd": 2.19,
+    "nieuw_usd": 2.39,
+    "usd_delta_pct": 9.1,
+    "fx_naar_usd": {
+      "2026-11": 1,
+      "2026-12": 1
+    },
+    "lijstprijs": {
+      "oud": 2.19,
+      "nieuw": 2.39,
+      "per": "month"
+    },
+    "richting": "verhoging",
+    "basis": "meting-op-meting",
+    "gemeten_maanden": [
+      "2026-11",
+      "2026-12"
+    ],
+    "run_ids": [
+      "2026-11_r1",
+      "2026-12_r1"
+    ],
+    "bron_url": "https://www.ipvanish.com/pricing/",
+    "archief_url": "https://web.archive.org/web/20261207072039/https://www.ipvanish.com/pricing/",
+    "onafhankelijk_na_te_lopen": true,
+    "archief_urls": {
+      "2026-11": "https://web.archive.org/web/20261102071820/https://www.ipvanish.com/pricing/",
+      "2026-12": "https://web.archive.org/web/20261207072039/https://www.ipvanish.com/pricing/"
+    },
+    "archief_getoetst": false,
+    "citeer": "ipvanish raised the price of its ipvanish-2yr plan from $2.19 to $2.39 per month (+9.1%) between 2026-11 and 2026-12 (Shortlist Price Index, measured on the vendor's own pricing page)."
+  },
+  {
+    "id": "antivirus|surfshark-one|surfshark-one|2026-12",
+    "datum": "2026-12",
+    "categorie": "Antivirus software",
+    "provider": "surfshark-one",
+    "plan_id": "surfshark-one",
+    "oud": 2.49,
+    "nieuw": 2.39,
+    "deltaPct": -4,
+    "valuta": "EUR",
+    "oud_usd": 2.78,
+    "nieuw_usd": 2.58,
+    "usd_delta_pct": -7.2,
+    "fx_naar_usd": {
+      "2026-11": 1.1172,
+      "2026-12": 1.0801
+    },
+    "lijstprijs": {
+      "oud": 2.49,
+      "nieuw": 2.39,
+      "per": "month"
+    },
+    "richting": "verlaging",
+    "basis": "meting-op-meting",
+    "gemeten_maanden": [
+      "2026-11",
+      "2026-12"
+    ],
+    "run_ids": [
+      "2026-11_r1",
+      "2026-12_r1"
+    ],
+    "bron_url": "https://surfshark.com/pricing",
+    "archief_url": "https://web.archive.org/web/20261206204807/https://surfshark.com/pricing",
+    "onafhankelijk_na_te_lopen": true,
+    "archief_urls": {
+      "2026-11": "https://web.archive.org/web/20261102071732/https://surfshark.com/pricing",
+      "2026-12": "https://web.archive.org/web/20261206204807/https://surfshark.com/pricing"
+    },
+    "archief_getoetst": false,
+    "citeer": "surfshark-one lowered the price of its surfshark-one plan from €2.49 to €2.39 per month (-4.0%) between 2026-11 and 2026-12 (Shortlist Price Index, measured on the vendor's own pricing page; surfshark-one prices in EUR, so the change is stated in EUR and carries no exchange-rate movement)."
+  },
+  {
+    "id": "antivirus|kaspersky|standard|2026-12",
+    "datum": "2026-12",
+    "categorie": "Antivirus software",
+    "provider": "kaspersky",
+    "plan_id": "standard",
+    "oud": 4.17,
+    "nieuw": 3.58,
+    "deltaPct": -14,
+    "valuta": "USD",
+    "oud_usd": 4.17,
+    "nieuw_usd": 3.58,
+    "usd_delta_pct": -14.1,
+    "fx_naar_usd": {
+      "2026-11": 1,
+      "2026-12": 1
+    },
+    "lijstprijs": {
+      "oud": 49.99,
+      "nieuw": 42.99,
+      "per": "year"
+    },
+    "richting": "verlaging",
+    "basis": "meting-op-meting",
+    "gemeten_maanden": [
+      "2026-11",
+      "2026-12"
+    ],
+    "run_ids": [
+      "2026-11_r1",
+      "2026-12_r1"
+    ],
+    "bron_url": "https://www.kaspersky.com/standard",
+    "archief_url": "http://web.archive.org/web/20261203120812/https://www.kaspersky.com/standard",
+    "onafhankelijk_na_te_lopen": true,
+    "archief_urls": {
+      "2026-11": "https://web.archive.org/web/20261102085007/https://usa.kaspersky.com/standard",
+      "2026-12": "http://web.archive.org/web/20261203120812/https://www.kaspersky.com/standard"
+    },
+    "archief_getoetst": false,
+    "citeer": "kaspersky lowered the price of its standard plan from $49.99 to $42.99 per year (-14.0%) between 2026-11 and 2026-12 (Shortlist Price Index, measured on the vendor's own pricing page; billed annually)."
+  },
+  {
+    "id": "newsletter-tools|mailchimp|essentials|2026-12",
+    "datum": "2026-12",
+    "categorie": "Newsletter tools",
+    "provider": "mailchimp",
+    "plan_id": "essentials",
+    "oud": 11,
+    "nieuw": 12,
+    "deltaPct": 9.1,
+    "valuta": "EUR",
+    "oud_usd": 12.29,
+    "nieuw_usd": 12.96,
+    "usd_delta_pct": 5.5,
+    "fx_naar_usd": {
+      "2026-11": 1.1172,
+      "2026-12": 1.0801
+    },
+    "lijstprijs": {
+      "oud": 11,
+      "nieuw": 12,
+      "per": "month"
+    },
+    "richting": "verhoging",
+    "basis": "meting-op-meting",
+    "gemeten_maanden": [
+      "2026-11",
+      "2026-12"
+    ],
+    "run_ids": [
+      "2026-11_r1",
+      "2026-12_r1"
+    ],
+    "bron_url": "https://mailchimp.com/pricing/",
+    "archief_url": "https://web.archive.org/web/20261207081154/https://mailchimp.com/pricing/marketing/",
+    "onafhankelijk_na_te_lopen": true,
+    "archief_urls": {
+      "2026-11": "https://web.archive.org/web/20261102082213/https://mailchimp.com/pricing/marketing/",
+      "2026-12": "https://web.archive.org/web/20261207081154/https://mailchimp.com/pricing/marketing/"
+    },
+    "archief_getoetst": false,
+    "citeer": "mailchimp raised the price of its essentials plan from €11 to €12 per month (+9.1%) between 2026-11 and 2026-12 (Shortlist Price Index, measured on the vendor's own pricing page; mailchimp prices in EUR, so the change is stated in EUR and carries no exchange-rate movement)."
+  },
+  {
+    "id": "learning-platforms|brilliant|annual|2026-12",
+    "datum": "2026-12",
+    "categorie": "Learning platforms",
+    "provider": "brilliant",
+    "plan_id": "annual",
+    "oud": 20.83,
+    "nieuw": 13.75,
+    "deltaPct": -34,
+    "valuta": "EUR",
+    "oud_usd": 23.27,
+    "nieuw_usd": 14.85,
+    "usd_delta_pct": -36.2,
+    "fx_naar_usd": {
+      "2026-11": 1.1172,
+      "2026-12": 1.0801
+    },
+    "lijstprijs": {
+      "oud": 20.83,
+      "nieuw": 13.75,
+      "per": "month"
+    },
+    "richting": "verlaging",
+    "basis": "meting-op-meting",
+    "gemeten_maanden": [
+      "2026-11",
+      "2026-12"
+    ],
+    "run_ids": [
+      "2026-11_r1",
+      "2026-12_r1"
+    ],
+    "bron_url": "https://brilliant.org/premium/",
+    "archief_url": "https://web.archive.org/web/20261207082402/https://brilliant.org/subscribe/",
+    "onafhankelijk_na_te_lopen": true,
+    "archief_urls": {
+      "2026-11": "https://web.archive.org/web/20261102083608/https://brilliant.org/subscribe/",
+      "2026-12": "https://web.archive.org/web/20261207082402/https://brilliant.org/subscribe/"
+    },
+    "archief_getoetst": false,
+    "citeer": "brilliant lowered the price of its annual plan from €20.83 to €13.75 per month (-34.0%) between 2026-11 and 2026-12 (Shortlist Price Index, measured on the vendor's own pricing page; brilliant prices in EUR, so the change is stated in EUR and carries no exchange-rate movement)."
   }
 ]

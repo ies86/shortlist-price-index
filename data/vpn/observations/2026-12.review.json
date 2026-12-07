@@ -1,0 +1,30 @@
+{
+  "maand": "2026-12",
+  "niche": "vpn",
+  "items": [
+    {
+      "provider_slug": "privadovpn",
+      "oud": null,
+      "nieuw": 1.11,
+      "vendor_url": "https://privadovpn.com/pricing/",
+      "archive_url": "",
+      "alt": 1.99,
+      "flags": [
+        "extractor_disagreement"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    },
+    {
+      "provider_slug": "purevpn",
+      "oud": 2.15,
+      "nieuw": 2.15,
+      "vendor_url": "https://www.purevpn.com/order",
+      "archive_url": "",
+      "alt": 1.49,
+      "flags": [
+        "extractor_disagreement"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    }
+  ]
+}

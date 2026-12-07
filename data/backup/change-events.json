@@ -1,5 +1,42 @@
 {
-  "events": [],
+  "events": [
+    {
+      "niche": "backup",
+      "provider_slug": "sync-com",
+      "month": "2026-12",
+      "run_id": "2026-12_r1",
+      "old_usd_mo": 4,
+      "new_usd_mo": 2.67,
+      "delta_pct": -33.25,
+      "currency": "USD",
+      "old_own": 4,
+      "new_own": 2.67,
+      "delta_pct_own": -33.25,
+      "delta_pct_usd": -33.2,
+      "vendor_url": "https://www.sync.com/pricing-individual/",
+      "archive_url": "",
+      "detected_at": "2026-12-07T07:27:42.949Z",
+      "pitched": false
+    },
+    {
+      "niche": "backup",
+      "provider_slug": "tresorit",
+      "month": "2026-12",
+      "run_id": "2026-12_r1",
+      "old_usd_mo": 4.46,
+      "new_usd_mo": 5.17,
+      "delta_pct": 20.05,
+      "currency": "EUR",
+      "old_own": 3.99,
+      "new_own": 4.79,
+      "delta_pct_own": 20.05,
+      "delta_pct_usd": 15.9,
+      "vendor_url": "https://tresorit.com/pricing/personal",
+      "archive_url": "",
+      "detected_at": "2026-12-07T07:27:42.961Z",
+      "pitched": false
+    }
+  ],
   "ingetrokken": [
     {
       "niche": "backup",

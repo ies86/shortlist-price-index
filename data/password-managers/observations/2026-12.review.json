@@ -1,0 +1,32 @@
+{
+  "maand": "2026-12",
+  "niche": "password-managers",
+  "items": [
+    {
+      "provider_slug": "keeper",
+      "oud": 4.34,
+      "nieuw": 0.36,
+      "vendor_url": "https://www.keepersecurity.com/pricing/personal-and-family.html",
+      "archive_url": "",
+      "alt": 52.02,
+      "flags": [
+        "out_of_band",
+        "suspect_jump",
+        "extractor_disagreement"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    },
+    {
+      "provider_slug": "lastpass",
+      "oud": null,
+      "nieuw": 42,
+      "vendor_url": "https://www.lastpass.com/pricing",
+      "archive_url": "",
+      "alt": null,
+      "flags": [
+        "out_of_band"
+      ],
+      "beoordeling": "geen beoordeling aanwezig"
+    }
+  ]
+}

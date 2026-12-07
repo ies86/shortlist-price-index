@@ -7,7 +7,7 @@
   "currency": "EUR",
   "unit": "/mnd",
   "updated": "2026-11-02",
-  "generated": "2026-11-27",
+  "generated": "2026-12-04",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-11-02",
@@ -36,9 +36,9 @@
     "notMeasured": 1,
     "underReview": 2
   },
-  "providersTracked": 9,
-  "averagePrice": 17.97,
-  "medianPrice": 16,
+  "providersTracked": 8,
+  "averagePrice": 20.1,
+  "medianPrice": 18.49,
   "cheapest": {
     "provider": "MasterClass",
     "price": 10
@@ -73,22 +73,6 @@
       "url": "https://leerplatformkiezer.nl/tools/brilliant"
     },
     {
-      "provider": "DataCamp",
-      "slug": "datacamp",
-      "price": 14,
-      "rating": 4.4,
-      "bestFor": "Data en AI leren",
-      "url": "https://leerplatformkiezer.nl/tools/datacamp"
-    },
-    {
-      "provider": "Udemy",
-      "slug": "udemy",
-      "price": 16,
-      "rating": 4.3,
-      "bestFor": "Losse cursussen kopen",
-      "url": "https://leerplatformkiezer.nl/tools/udemy"
-    },
-    {
       "provider": "Codecademy",
       "slug": "codecademy",
       "price": 17.99,
@@ -111,6 +95,14 @@
       "rating": 4.2,
       "bestFor": "Zakelijke vaardigheden",
       "url": "https://leerplatformkiezer.nl/tools/linkedin-learning"
+    },
+    {
+      "provider": "DataCamp",
+      "slug": "datacamp",
+      "price": 29,
+      "rating": 4.4,
+      "bestFor": "Data en AI leren",
+      "url": "https://leerplatformkiezer.nl/tools/datacamp"
     },
     {
       "provider": "Coursera",

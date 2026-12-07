@@ -17,6 +17,42 @@
       "archive_url": "",
       "detected_at": "2026-11-02T08:27:32.229Z",
       "pitched": false
+    },
+    {
+      "niche": "esim",
+      "provider_slug": "saily",
+      "month": "2026-12",
+      "run_id": "2026-12_r1",
+      "old_usd_mo": 19.54,
+      "new_usd_mo": 19.97,
+      "delta_pct": 5.72,
+      "currency": "EUR",
+      "old_own": 17.49,
+      "new_own": 18.49,
+      "delta_pct_own": 5.72,
+      "delta_pct_usd": 2.2,
+      "vendor_url": "https://saily.com/esim-europe/",
+      "archive_url": "",
+      "detected_at": "2026-12-07T08:16:08.341Z",
+      "pitched": false
+    },
+    {
+      "niche": "esim",
+      "provider_slug": "nomad",
+      "month": "2026-12",
+      "run_id": "2026-12_r1",
+      "old_usd_mo": 17.51,
+      "new_usd_mo": 17.47,
+      "delta_pct": 3.19,
+      "currency": "EUR",
+      "old_own": 15.67,
+      "new_own": 16.17,
+      "delta_pct_own": 3.19,
+      "delta_pct_usd": -0.2,
+      "vendor_url": "https://www.nomadesim.com/europe-eSIM",
+      "archive_url": "",
+      "detected_at": "2026-12-07T08:16:08.354Z",
+      "pitched": false
     }
   ]
 }

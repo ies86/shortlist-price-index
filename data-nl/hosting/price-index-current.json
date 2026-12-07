@@ -7,12 +7,12 @@
   "currency": "EUR",
   "catalogueFx": {
     "base": "EUR",
-    "usdPerEur": 1.099,
-    "rateDate": "2026-11-20"
+    "usdPerEur": 1.0957,
+    "rateDate": "2026-11-27"
   },
   "unit": "/mnd",
   "updated": "2026-11-02",
-  "generated": "2026-11-27",
+  "generated": "2026-12-04",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-11-02",
@@ -42,7 +42,7 @@
     "underReview": 3
   },
   "providersTracked": 12,
-  "averagePrice": 8.35,
+  "averagePrice": 8.44,
   "medianPrice": 4.32,
   "cheapest": {
     "provider": "Vimexx",
@@ -94,7 +94,7 @@
     {
       "provider": "SiteGround",
       "slug": "siteground",
-      "price": 1.99,
+      "price": 2.99,
       "currency": "EUR",
       "rating": 4.3,
       "bestFor": "Serieuze WordPress-sites",

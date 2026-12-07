@@ -1,0 +1,31 @@
+{
+  "niche": "newsletter-tools",
+  "maand": "2026-12",
+  "n_total": 11,
+  "n_observed_new": 0,
+  "n_observed_changed": 1,
+  "n_observed_unchanged": 5,
+  "n_under_review": 4,
+  "n_missing": 1,
+  "canary_ok": true,
+  "alarms": [
+    {
+      "type": "dekking_gedaald",
+      "ernst": "verwerp_aggregaat",
+      "detail": {
+        "schoon": 6,
+        "rollingMedian": 8.5
+      }
+    },
+    {
+      "type": "onvoldoende_dekking",
+      "ernst": "verwerp_aggregaat",
+      "detail": {
+        "verified": 6,
+        "tracked": 11,
+        "note": "te weinig geverifieerde aanbieders om een citeerbare index te publiceren"
+      }
+    }
+  ],
+  "publishable": false
+}

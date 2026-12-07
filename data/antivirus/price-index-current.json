@@ -6,7 +6,7 @@
   "methodology": "Lowest paid monthly price per provider. Free tiers excluded. Hand-curated guide prices; automated monthly measurement in rollout.",
   "unit": "/mo",
   "updated": "2026-11-02",
-  "generated": "2026-11-25",
+  "generated": "2026-12-05",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-11-02",
@@ -27,7 +27,7 @@
   "medianPrice": 4.59,
   "cheapest": {
     "provider": "Surfshark One",
-    "price": 2.49
+    "price": 2.39
   },
   "mostExpensive": {
     "provider": "Aura",
@@ -37,7 +37,7 @@
     {
       "provider": "Surfshark One",
       "slug": "surfshark-one",
-      "price": 2.49,
+      "price": 2.39,
       "rating": 4.2,
       "bestFor": "VPN-first users",
       "url": "https://antivirusshortlist.com/tools/surfshark-one"
@@ -176,7 +176,7 @@
         "renewal": 77.99,
         "multiplier": 1.6,
         "threeYearTotal": 205.06,
-        "checkedAt": "2026-11-23"
+        "checkedAt": "2026-11-30"
       },
       {
         "provider": "F-Secure Total",
@@ -185,7 +185,7 @@
         "renewal": 84.99,
         "multiplier": 1,
         "threeYearTotal": 254.97,
-        "checkedAt": "2026-11-23"
+        "checkedAt": "2026-11-30"
       },
       {
         "provider": "Bitdefender Total Security",
@@ -212,7 +212,7 @@
         "renewal": 124.99,
         "multiplier": 1,
         "threeYearTotal": 374.97,
-        "checkedAt": "2026-11-23"
+        "checkedAt": "2026-11-30"
       }
     ]
   },

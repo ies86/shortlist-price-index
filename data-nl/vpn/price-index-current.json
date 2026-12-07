@@ -6,22 +6,22 @@
   "methodology": "Laagste betaalde maandprijs per aanbieder. Gratis versies tellen niet mee. Elke prijs komt van de pagina van de aanbieder en wordt wekelijks opnieuw gecontroleerd. Eens per maand wordt een meting bewaard in history.",
   "currency": "EUR",
   "unit": "/mnd",
-  "updated": "2026-11-02",
-  "generated": "2026-11-26",
+  "updated": "2026-12-07",
+  "generated": "2026-12-07",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
-    "date": "2026-11-02",
-    "month": "2026-11",
+    "date": "2026-12-07",
+    "month": "2026-12",
     "basis": "measured",
     "currency": "USD",
-    "providersMeasured": 10,
-    "averagePrice": 4.96,
-    "medianPrice": 3.98,
-    "cheapestPrice": 2.19,
+    "providersMeasured": 12,
+    "averagePrice": 4.48,
+    "medianPrice": 3.41,
+    "cheapestPrice": 1.93,
     "fx": {
       "base": "EUR",
-      "usdPerEur": 1.1172,
-      "rateDate": "2026-10-30",
+      "usdPerEur": 1.0801,
+      "rateDate": "2026-12-04",
       "exactOnMeasurementDate": false,
       "source": "European Central Bank via frankfurter.app"
     },
@@ -29,16 +29,16 @@
       "currency": "EUR",
       "derived": true,
       "note": "Omgerekend uit de gemeten bedragen met de ECB-referentiekoers van rateDate hierboven. Niet zelf gemeten.",
-      "averagePrice": 4.44,
-      "medianPrice": 3.56,
-      "cheapestPrice": 1.96
+      "averagePrice": 4.15,
+      "medianPrice": 3.16,
+      "cheapestPrice": 1.79
     },
-    "notMeasured": 2,
-    "underReview": 3
+    "notMeasured": 1,
+    "underReview": 2
   },
   "providersTracked": 13,
-  "averagePrice": 2.69,
-  "medianPrice": 2.33,
+  "averagePrice": 2.7,
+  "medianPrice": 2.19,
   "cheapest": {
     "provider": "PrivadoVPN",
     "price": 1.11,
@@ -62,7 +62,7 @@
     {
       "provider": "Private Internet Access",
       "slug": "private-internet-access",
-      "price": 1.69,
+      "price": 1.79,
       "currency": "EUR",
       "rating": 4.2,
       "bestFor": "Onbeperkt aantal apparaten",
@@ -78,24 +78,6 @@
       "url": "https://kiesvpn.nl/tools/purevpn"
     },
     {
-      "provider": "IPVanish",
-      "slug": "ipvanish",
-      "price": 1.97,
-      "currency": "EUR",
-      "rating": 4,
-      "bestFor": "Onbeperkt aantal apparaten",
-      "url": "https://kiesvpn.nl/tools/ipvanish"
-    },
-    {
-      "provider": "CyberGhost",
-      "slug": "cyberghost",
-      "price": 1.99,
-      "currency": "EUR",
-      "rating": 4.3,
-      "bestFor": "7 apparaten tegelijk",
-      "url": "https://kiesvpn.nl/tools/cyberghost"
-    },
-    {
       "provider": "PrivateVPN",
       "slug": "privatevpn",
       "price": 2.08,
@@ -105,22 +87,40 @@
       "url": "https://kiesvpn.nl/tools/privatevpn"
     },
     {
-      "provider": "hide.me",
-      "slug": "hide-me",
-      "price": 2.33,
-      "currency": "EUR",
-      "rating": 4.1,
-      "bestFor": "10 apparaten tegelijk",
-      "url": "https://kiesvpn.nl/tools/hide-me"
-    },
-    {
       "provider": "Surfshark",
       "slug": "surfshark",
-      "price": 2.49,
+      "price": 2.09,
       "currency": "EUR",
       "rating": 4.6,
       "bestFor": "Onbeperkt aantal apparaten",
       "url": "https://kiesvpn.nl/tools/surfshark"
+    },
+    {
+      "provider": "IPVanish",
+      "slug": "ipvanish",
+      "price": 2.15,
+      "currency": "EUR",
+      "rating": 4,
+      "bestFor": "Onbeperkt aantal apparaten",
+      "url": "https://kiesvpn.nl/tools/ipvanish"
+    },
+    {
+      "provider": "CyberGhost",
+      "slug": "cyberghost",
+      "price": 2.19,
+      "currency": "EUR",
+      "rating": 4.3,
+      "bestFor": "7 apparaten tegelijk",
+      "url": "https://kiesvpn.nl/tools/cyberghost"
+    },
+    {
+      "provider": "hide.me",
+      "slug": "hide-me",
+      "price": 2.41,
+      "currency": "EUR",
+      "rating": 4.1,
+      "bestFor": "10 apparaten tegelijk",
+      "url": "https://kiesvpn.nl/tools/hide-me"
     },
     {
       "provider": "ExpressVPN",
@@ -294,6 +294,25 @@
         "basis": "EUR",
         "usd_per_eur": 1.1172,
         "koersdatum": "2026-10-30",
+        "exact": false,
+        "bron": "European Central Bank via frankfurter.app"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "month": "2026-12",
+      "measured": true,
+      "avg": 4.48,
+      "median": 3.41,
+      "cheapest": 1.93,
+      "count": 12,
+      "n_missing": 1,
+      "n_under_review": 2,
+      "currency": "USD",
+      "fx": {
+        "basis": "EUR",
+        "usd_per_eur": 1.0801,
+        "koersdatum": "2026-12-04",
         "exact": false,
         "bron": "European Central Bank via frankfurter.app"
       }
