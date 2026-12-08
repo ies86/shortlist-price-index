@@ -2,6 +2,15 @@
 
 All notable changes to the Shortlist Price Index dataset. Snapshots are taken monthly; each entry lists the snapshot date and what changed.
 
+## 2026-12-08: copies of provider pages removed from the dataset
+
+- **What.** The folder `data/us-dump/2026-10-01` is no longer part of the dataset. It held 40 screenshots,
+  47 page texts and one index file of provider pricing pages, captured on 1 October 2026 from a United States
+  connection.
+- **Why.** These are copies of third-party pages. They were never part of the price series and do not fall under
+  the CC BY 4.0 licence of this dataset.
+- **What it means for the series.** Nothing. No observation, price or index value changes.
+
 ## 2026-12-01: aloSIM leaves the measured travel eSIM set (method `esim-v4-2026-12`)
 
 - **Why.** Since late November 2026 aloSIM sells its Europe plans by trip length (our reading of
