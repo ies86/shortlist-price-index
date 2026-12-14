@@ -17,10 +17,10 @@
     {
       "provider_slug": "jimdo",
       "oud": 13.41,
-      "nieuw": 13.18,
+      "nieuw": 13.2,
       "vendor_url": "https://www.jimdo.com/pricing/website/",
       "archive_url": "",
-      "alt": 10.98,
+      "alt": 11,
       "flags": [
         "extractor_disagreement"
       ],
@@ -42,7 +42,7 @@
     {
       "provider_slug": "squarespace",
       "oud": 19,
-      "nieuw": 12.96,
+      "nieuw": 12.98,
       "vendor_url": "https://www.squarespace.com/pricing",
       "archive_url": "",
       "alt": 0.09,

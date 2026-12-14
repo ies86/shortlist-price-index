@@ -7,7 +7,7 @@
       "oud": null,
       "nieuw": 0.45,
       "vendor_url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
-      "archive_url": "",
+      "archive_url": "https://web.archive.org/web/20261207072747/https://www.pcloud.com/cloud-storage-pricing-plans.html",
       "alt": 19.71,
       "flags": [
         "out_of_band",
@@ -20,7 +20,7 @@
       "oud": 5.55,
       "nieuw": 72.5,
       "vendor_url": "https://icedrive.net/plans",
-      "archive_url": "",
+      "archive_url": "https://web.archive.org/web/20261207072817/https://icedrive.net/plans",
       "alt": null,
       "flags": [
         "out_of_band",
@@ -33,7 +33,7 @@
       "oud": 11.42,
       "nieuw": 3.99,
       "vendor_url": "https://proton.me/drive/pricing",
-      "archive_url": "",
+      "archive_url": "https://web.archive.org/web/20261206212250/https://proton.me/drive/pricing",
       "alt": null,
       "flags": [
         "high_spread",
@@ -46,7 +46,7 @@
       "oud": null,
       "nieuw": 3.78,
       "vendor_url": "https://mega.io/pricing",
-      "archive_url": "",
+      "archive_url": "https://web.archive.org/web/20261207073332/https://mega.io/pricing",
       "alt": null,
       "flags": [
         "naheffing_per_eenheid"

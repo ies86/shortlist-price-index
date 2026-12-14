@@ -6,7 +6,7 @@
   "methodology": "Lowest paid monthly price per provider. Free tiers excluded. Prices are read from each provider's own pricing page by a weekly price watch. A monthly measurement is archived in history.",
   "unit": "/mo",
   "updated": "2026-12-07",
-  "generated": "2026-12-07",
+  "generated": "2026-12-13",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-12-07",
@@ -75,7 +75,7 @@
       "provider": "Surfshark",
       "slug": "surfshark",
       "price": 2.09,
-      "rating": 4.6,
+      "rating": 4.7,
       "bestFor": "Unlimited devices",
       "url": "https://vpnshortlist.com/tools/surfshark"
     },
@@ -91,7 +91,7 @@
       "provider": "CyberGhost",
       "slug": "cyberghost",
       "price": 2.19,
-      "rating": 4.3,
+      "rating": 4.6,
       "bestFor": "7 devices at once",
       "url": "https://vpnshortlist.com/tools/cyberghost"
     },
@@ -115,7 +115,7 @@
       "provider": "ExpressVPN",
       "slug": "expressvpn",
       "price": 2.99,
-      "rating": 4.4,
+      "rating": 4.3,
       "bestFor": "10 devices at once",
       "url": "https://vpnshortlist.com/tools/expressvpn"
     },
@@ -123,7 +123,7 @@
       "provider": "Proton VPN",
       "slug": "proton-vpn",
       "price": 3.49,
-      "rating": 4.5,
+      "rating": 4.6,
       "bestFor": "10 devices at once",
       "url": "https://vpnshortlist.com/tools/proton-vpn"
     },

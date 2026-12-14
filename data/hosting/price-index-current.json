@@ -5,22 +5,22 @@
   "license": "CC BY 4.0 - free to reuse with attribution and a link to HostingShortlist",
   "methodology": "Lowest paid monthly price per provider. Free tiers excluded. Hand-curated guide prices from the providers' pricing pages; automated monthly measurement in rollout.",
   "unit": "/mo",
-  "updated": "2026-11-02",
-  "generated": "2026-12-06",
+  "updated": "2026-12-14",
+  "generated": "2026-12-14",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
-    "date": "2026-11-02",
-    "month": "2026-11",
+    "date": "2026-12-14",
+    "month": "2026-12",
     "basis": "measured",
     "currency": "USD",
-    "providersMeasured": 10,
-    "averagePrice": 8.36,
-    "medianPrice": 2.86,
+    "providersMeasured": 9,
+    "averagePrice": 9.79,
+    "medianPrice": 3.12,
     "cheapestPrice": 1,
     "fx": null,
     "alsoIn": null,
     "notMeasured": 1,
-    "underReview": 3
+    "underReview": 4
   },
   "providersTracked": 13,
   "averagePrice": 8.61,
@@ -168,6 +168,14 @@
         "threeYearTotal": 143.64
       },
       {
+        "provider": "GoDaddy",
+        "slug": "godaddy",
+        "intro": 5.99,
+        "renewal": 11.99,
+        "multiplier": 2,
+        "threeYearTotal": 215.64
+      },
+      {
         "provider": "IONOS",
         "slug": "ionos",
         "intro": 4,
@@ -190,14 +198,6 @@
         "renewal": 13.99,
         "multiplier": 9.4,
         "threeYearTotal": 353.64
-      },
-      {
-        "provider": "GoDaddy",
-        "slug": "godaddy",
-        "intro": 5.99,
-        "renewal": 11.99,
-        "multiplier": 2,
-        "threeYearTotal": 359.64
       },
       {
         "provider": "SiteGround",
@@ -278,6 +278,18 @@
       "count": 10,
       "n_missing": 1,
       "n_under_review": 3,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-12-14",
+      "month": "2026-12",
+      "measured": true,
+      "avg": 9.79,
+      "median": 3.12,
+      "cheapest": 1,
+      "count": 9,
+      "n_missing": 1,
+      "n_under_review": 4,
       "currency": "USD"
     }
   ]

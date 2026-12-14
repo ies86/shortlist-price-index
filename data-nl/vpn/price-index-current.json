@@ -7,7 +7,7 @@
   "currency": "EUR",
   "unit": "/mnd",
   "updated": "2026-12-07",
-  "generated": "2026-12-07",
+  "generated": "2026-12-11",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-12-07",
@@ -91,7 +91,7 @@
       "slug": "surfshark",
       "price": 2.09,
       "currency": "EUR",
-      "rating": 4.6,
+      "rating": 4.7,
       "bestFor": "Onbeperkt aantal apparaten",
       "url": "https://kiesvpn.nl/tools/surfshark"
     },
@@ -109,7 +109,7 @@
       "slug": "cyberghost",
       "price": 2.19,
       "currency": "EUR",
-      "rating": 4.3,
+      "rating": 4.6,
       "bestFor": "7 apparaten tegelijk",
       "url": "https://kiesvpn.nl/tools/cyberghost"
     },
@@ -127,27 +127,27 @@
       "slug": "expressvpn",
       "price": 2.49,
       "currency": "EUR",
-      "rating": 4.4,
+      "rating": 4.3,
       "bestFor": "10 apparaten tegelijk",
       "url": "https://kiesvpn.nl/tools/expressvpn"
-    },
-    {
-      "provider": "NordVPN",
-      "slug": "nordvpn",
-      "price": 3.49,
-      "currency": "EUR",
-      "rating": 4.7,
-      "bestFor": "10 apparaten tegelijk",
-      "url": "https://kiesvpn.nl/tools/nordvpn"
     },
     {
       "provider": "Proton VPN",
       "slug": "proton-vpn",
       "price": 3.49,
       "currency": "EUR",
-      "rating": 4.5,
+      "rating": 4.6,
       "bestFor": "10 apparaten tegelijk",
       "url": "https://kiesvpn.nl/tools/proton-vpn"
+    },
+    {
+      "provider": "NordVPN",
+      "slug": "nordvpn",
+      "price": 3.49,
+      "currency": "EUR",
+      "rating": 4.5,
+      "bestFor": "10 apparaten tegelijk",
+      "url": "https://kiesvpn.nl/tools/nordvpn"
     },
     {
       "provider": "Mozilla VPN",
@@ -163,7 +163,7 @@
       "slug": "mullvad",
       "price": 5,
       "currency": "EUR",
-      "rating": 4.6,
+      "rating": 4.4,
       "bestFor": "5 apparaten tegelijk",
       "url": "https://kiesvpn.nl/tools/mullvad"
     }

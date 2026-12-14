@@ -5,10 +5,10 @@
     {
       "provider_slug": "domestika",
       "oud": 13.92,
-      "nieuw": 4.5,
+      "nieuw": 4.51,
       "vendor_url": "https://www.domestika.org/en/plus",
       "archive_url": "",
-      "alt": 26.91,
+      "alt": 26.96,
       "flags": [
         "out_of_band",
         "suspect_jump",
@@ -19,7 +19,7 @@
     {
       "provider_slug": "datacamp",
       "oud": 31.28,
-      "nieuw": 16.2,
+      "nieuw": 16.23,
       "vendor_url": "https://www.datacamp.com/pricing",
       "archive_url": "",
       "alt": null,
@@ -31,24 +31,12 @@
     {
       "provider_slug": "udemy",
       "oud": null,
-      "nieuw": 16.19,
+      "nieuw": 16.22,
       "vendor_url": "https://www.udemy.com/personal-plan/",
       "archive_url": "",
       "alt": null,
       "flags": [
         "period_unknown"
-      ],
-      "beoordeling": "geen beoordeling aanwezig"
-    },
-    {
-      "provider_slug": "coursera",
-      "oud": 33.05,
-      "nieuw": 75.61,
-      "vendor_url": "https://www.coursera.org/courseraplus",
-      "archive_url": "",
-      "alt": null,
-      "flags": [
-        "suspect_jump"
       ],
       "beoordeling": "geen beoordeling aanwezig"
     },

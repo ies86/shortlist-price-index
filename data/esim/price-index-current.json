@@ -4,7 +4,7 @@
   "license": "CC BY 4.0 - free to reuse with attribution and a link to eSIMShortlist",
   "methodology": "USD per GB = price of each provider's 5 GB / 30-day reference plan divided by 5. Unlimited plans and free tiers excluded. Hand-curated guide prices; automated monthly measurement in rollout.",
   "updated": "2026-12-07",
-  "generated": "2026-12-07",
+  "generated": "2026-12-13",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-12-07",
@@ -22,11 +22,11 @@
   },
   "basisGb": 5,
   "providersTracked": 4,
-  "averagePricePerGB": 3.51,
+  "averagePricePerGB": 3.47,
   "medianPricePerGB": 3.55,
   "cheapest": {
     "provider": "GigSky",
-    "pricePerGB": 3.06
+    "pricePerGB": 2.89
   },
   "mostExpensive": {
     "provider": "Saily",
@@ -36,8 +36,8 @@
     {
       "provider": "GigSky",
       "slug": "gigsky",
-      "referencePlanUSD": 15.29,
-      "pricePerGB": 3.06
+      "referencePlanUSD": 14.44,
+      "pricePerGB": 2.89
     },
     {
       "provider": "Nomad",

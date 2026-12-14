@@ -6,7 +6,7 @@
   "methodology": "Lowest paid monthly price per provider, in US dollars as shown on the provider's own pricing page. Free tiers excluded, and so are providers without a US dollar price that they charge. Hand-curated guide prices; automated monthly measurement in rollout.",
   "unit": "/mo",
   "updated": "2026-12-07",
-  "generated": "2026-12-07",
+  "generated": "2026-12-13",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-12-07",
@@ -24,8 +24,8 @@
   },
   "providersTracked": 15,
   "currency": "USD",
-  "averagePrice": 6.07,
-  "medianPrice": 6.29,
+  "averagePrice": 6.05,
+  "medianPrice": 6.99,
   "cheapest": {
     "provider": "Apple iCloud+",
     "price": 0.99,
@@ -42,34 +42,33 @@
       "slug": "icloud",
       "price": 0.99,
       "currency": "USD",
-      "rating": 4.2,
+      "rating": 4.3,
       "bestFor": "iPhone and Mac households",
       "url": "https://backupshortlist.com/tools/icloud"
-    },
-    {
-      "provider": "Microsoft OneDrive",
-      "slug": "onedrive",
-      "price": 1.67,
-      "currency": "USD",
-      "rating": 4.3,
-      "bestFor": "Windows + Office users",
-      "url": "https://backupshortlist.com/tools/onedrive"
     },
     {
       "provider": "Google One",
       "slug": "google-one",
       "price": 1.67,
       "currency": "USD",
-      "rating": 4.2,
+      "rating": 4.3,
       "bestFor": "Android and Gmail households",
       "url": "https://backupshortlist.com/tools/google-one"
+    },
+    {
+      "provider": "Microsoft OneDrive",
+      "slug": "onedrive",
+      "price": 1.67,
+      "currency": "USD",
+      "rating": 4.2,
+      "bestFor": "Windows + Office users",
+      "url": "https://backupshortlist.com/tools/onedrive"
     },
     {
       "provider": "CloudsLinker",
       "slug": "cloudslinker",
       "price": 3.33,
       "currency": "USD",
-      "rating": 3.9,
       "bestFor": "Moving data between clouds",
       "url": "https://backupshortlist.com/tools/cloudslinker"
     },
@@ -78,7 +77,7 @@
       "slug": "proton-drive",
       "price": 3.99,
       "currency": "USD",
-      "rating": 4.4,
+      "rating": 4.2,
       "bestFor": "Privacy-first users",
       "url": "https://backupshortlist.com/tools/proton-drive"
     },
@@ -87,7 +86,7 @@
       "slug": "pcloud",
       "price": 4.17,
       "currency": "USD",
-      "rating": 4.6,
+      "rating": 4.3,
       "bestFor": "Long-term storage, pay once",
       "url": "https://backupshortlist.com/tools/pcloud"
     },
@@ -96,43 +95,52 @@
       "slug": "acronis",
       "price": 6.08,
       "currency": "USD",
-      "rating": 4.2,
+      "rating": 4.4,
       "bestFor": "Power users, disk images",
       "url": "https://backupshortlist.com/tools/acronis"
-    },
-    {
-      "provider": "Icedrive",
-      "slug": "icedrive",
-      "price": 6.29,
-      "currency": "USD",
-      "rating": 4,
-      "bestFor": "Style-conscious switchers",
-      "url": "https://backupshortlist.com/tools/icedrive"
     },
     {
       "provider": "IDrive",
       "slug": "idrive",
       "price": 6.99,
       "currency": "USD",
-      "rating": 4.5,
+      "rating": 4.6,
       "bestFor": "Backing up everything you own",
       "url": "https://backupshortlist.com/tools/idrive"
+    },
+    {
+      "provider": "Icedrive",
+      "slug": "icedrive",
+      "price": 6.99,
+      "currency": "USD",
+      "rating": 4,
+      "bestFor": "Style-conscious switchers",
+      "url": "https://backupshortlist.com/tools/icedrive"
     },
     {
       "provider": "NordLocker",
       "slug": "nordlocker",
       "price": 6.99,
       "currency": "USD",
-      "rating": 4,
+      "rating": 3.9,
       "bestFor": "Vaulting sensitive files",
       "url": "https://backupshortlist.com/tools/nordlocker"
+    },
+    {
+      "provider": "Sync.com",
+      "slug": "sync-com",
+      "price": 8,
+      "currency": "USD",
+      "rating": 4.4,
+      "bestFor": "Private storage without friction",
+      "url": "https://backupshortlist.com/tools/sync-com"
     },
     {
       "provider": "Carbonite Safe",
       "slug": "carbonite",
       "price": 8,
       "currency": "USD",
-      "rating": 3.9,
+      "rating": 4.3,
       "bestFor": "Non-technical households",
       "url": "https://backupshortlist.com/tools/carbonite"
     },
@@ -144,15 +152,6 @@
       "rating": 4.5,
       "bestFor": "One-computer households",
       "url": "https://backupshortlist.com/tools/backblaze"
-    },
-    {
-      "provider": "Sync.com",
-      "slug": "sync-com",
-      "price": 9,
-      "currency": "USD",
-      "rating": 4.5,
-      "bestFor": "Private storage without friction",
-      "url": "https://backupshortlist.com/tools/sync-com"
     },
     {
       "provider": "Dropbox",
@@ -168,7 +167,7 @@
       "slug": "tresorit",
       "price": 13.59,
       "currency": "USD",
-      "rating": 4.3,
+      "rating": 4,
       "bestFor": "Professionals with sensitive files",
       "url": "https://backupshortlist.com/tools/tresorit"
     }

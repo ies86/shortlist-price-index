@@ -7,7 +7,7 @@
   "currency": "EUR",
   "unit": "/mnd",
   "updated": "2026-11-02",
-  "generated": "2026-12-04",
+  "generated": "2026-12-11",
   "figuresFrom": "editorial catalogue",
   "verifiedMeasurement": {
     "date": "2026-11-02",
@@ -37,17 +37,25 @@
     "underReview": 2
   },
   "providersTracked": 8,
-  "averagePrice": 20.1,
-  "medianPrice": 18.49,
+  "averagePrice": 18.73,
+  "medianPrice": 18.53,
   "cheapest": {
-    "provider": "MasterClass",
-    "price": 10
+    "provider": "Domestika",
+    "price": 4.17
   },
   "mostExpensive": {
     "provider": "Coursera",
     "price": 29.58
   },
   "providers": [
+    {
+      "provider": "Domestika",
+      "slug": "domestika",
+      "price": 4.17,
+      "rating": 4.2,
+      "bestFor": "Creatieve hobbyisten",
+      "url": "https://leerplatformkiezer.nl/tools/domestika"
+    },
     {
       "provider": "MasterClass",
       "slug": "masterclass",
@@ -57,17 +65,9 @@
       "url": "https://leerplatformkiezer.nl/tools/masterclass"
     },
     {
-      "provider": "Domestika",
-      "slug": "domestika",
-      "price": 12.46,
-      "rating": 4.2,
-      "bestFor": "Creatieve hobbyisten",
-      "url": "https://leerplatformkiezer.nl/tools/domestika"
-    },
-    {
       "provider": "Brilliant",
       "slug": "brilliant",
-      "price": 13.75,
+      "price": 11,
       "rating": 4.3,
       "bestFor": "Dagelijkse hersentraining",
       "url": "https://leerplatformkiezer.nl/tools/brilliant"
@@ -83,7 +83,7 @@
     {
       "provider": "Pluralsight",
       "slug": "pluralsight",
-      "price": 19,
+      "price": 19.08,
       "rating": 4.1,
       "bestFor": "IT-professionals",
       "url": "https://leerplatformkiezer.nl/tools/pluralsight"

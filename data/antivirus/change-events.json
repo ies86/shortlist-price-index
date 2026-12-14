@@ -53,6 +53,42 @@
       "archive_url": "",
       "detected_at": "2026-11-02T08:46:02.254Z",
       "pitched": false
+    },
+    {
+      "niche": "antivirus",
+      "provider_slug": "surfshark-one",
+      "month": "2026-12",
+      "run_id": "2026-12_r1",
+      "old_usd_mo": 2.78,
+      "new_usd_mo": 2.58,
+      "delta_pct": -4.02,
+      "currency": "EUR",
+      "old_own": 2.49,
+      "new_own": 2.39,
+      "delta_pct_own": -4.02,
+      "delta_pct_usd": -7.2,
+      "vendor_url": "https://surfshark.com/pricing",
+      "archive_url": "https://web.archive.org/web/20261206204807/https://surfshark.com/pricing",
+      "detected_at": "2026-12-14T07:37:58.497Z",
+      "pitched": false
+    },
+    {
+      "niche": "antivirus",
+      "provider_slug": "kaspersky",
+      "month": "2026-12",
+      "run_id": "2026-12_r1",
+      "old_usd_mo": 4.17,
+      "new_usd_mo": 3.58,
+      "delta_pct": -14,
+      "currency": "USD",
+      "old_own": 4.17,
+      "new_own": 3.58,
+      "delta_pct_own": -14,
+      "delta_pct_usd": -14.1,
+      "vendor_url": "https://www.kaspersky.com/standard",
+      "archive_url": "http://web.archive.org/web/20261203120812/https://www.kaspersky.com/standard",
+      "detected_at": "2026-12-14T07:37:58.503Z",
+      "pitched": false
     }
   ],
   "ingetrokken": [

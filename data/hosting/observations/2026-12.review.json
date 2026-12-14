@@ -7,7 +7,7 @@
       "oud": 3.82,
       "nieuw": 20,
       "vendor_url": "https://www.bluehost.com/pricing",
-      "archive_url": "",
+      "archive_url": "http://web.archive.org/web/20261207070708/https://www.bluehost.com/pricing",
       "alt": 3.99,
       "flags": [
         "out_of_band",
@@ -31,7 +31,7 @@
     {
       "provider_slug": "siteground",
       "oud": 3.36,
-      "nieuw": 3.23,
+      "nieuw": 3.24,
       "vendor_url": "https://www.siteground.com/web-hosting.htm",
       "archive_url": "",
       "alt": 2.99,
@@ -41,21 +41,9 @@
       "beoordeling": "geen beoordeling aanwezig"
     },
     {
-      "provider_slug": "cloudways",
-      "oud": null,
-      "nieuw": 2,
-      "vendor_url": "https://www.cloudways.com/en/pricing.php",
-      "archive_url": "",
-      "alt": 11,
-      "flags": [
-        "extractor_disagreement"
-      ],
-      "beoordeling": "geen beoordeling aanwezig"
-    },
-    {
       "provider_slug": "servebolt",
       "oud": null,
-      "nieuw": 106.93,
+      "nieuw": 107.12,
       "vendor_url": "https://servebolt.com/pricing/",
       "archive_url": "",
       "alt": null,
